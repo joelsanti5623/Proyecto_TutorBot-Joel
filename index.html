@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TutorBot - Gestion de Tutorías</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div>
+                <h1>TutorBot</h1>
+                <p class="subtitle">Plataforma web para agendar, consultar y cancelar tutorías</p>
+            </div>
+            <span class="tag">Vista web</span>
+        </header>
+
+        <div class="grid">
+            <section class="card">
+                <h2>Agendar tutoria</h2>
+                <form id="formTutoria">
+                    <label for="estudiante">Estudiante</label>
+                    <input id="estudiante" type="text" placeholder="Nombre o codigo del estudiante" required />
+
+                    <label for="materia">Materia</label>
+                    <input id="materia" type="text" placeholder="Ej: programacion, Bases de Datos" required />
+
+                    <label for="fecha">Fecha</label>
+                    <input id="fecha" type="date" required />
+
+                    <label for="hora">Hora</label>
+                    <input id="hora" type="time" required />
+
+                    <button type="submit">Agendar tutoria</button>
+                </form>
+                <p id="mensajeEstado" class="msg"></p>
+            </section>
+
+            <section class="card">
+                <h2>Tutorias programadas</h2>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>ID</th>
+                            <th>Estudiantes</th>
+                            <th>Materia</th>
+                            <th>Fecha y hora</th>
+                            <th>Estado</th>
+                            <th>Accion</th>
+                        </tr>
+                    </thead>
+                    <tbody id="tablaTutorias"></tbody>
+                </table>
+            </section>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
